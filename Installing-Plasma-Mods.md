@@ -24,3 +24,22 @@ To `UnityModManagerConfigLocal.xml`
 
 6. Press the Install button on the top to install the the mod manager
 
+# Installing Plasma Mods
+1. Find the github repository for the mod you want to install, we will use [Guru Meditation Autosave](https://github.com/Plasma-Modding/Guru-Medititation-Autosave) as an example.
+2. Find the releases section and click on the latest one
+
+![image](https://user-images.githubusercontent.com/15696741/195192513-e3797bcb-a672-4c70-a759-48503610c1c8.png)
+
+
+3. Find the mod zip file (not the source code) and download it
+
+![image](https://user-images.githubusercontent.com/15696741/195192755-6a2ee778-508c-45be-97f4-05dda6cf6a87.png)
+
+
+4. In Unity Mod Manager, switch to the "Mods" tab and drag the zip file into the "Drop zip files here" section. Alternatively, you can click the "Install Mod" button to avoid dragging and dropping.
+
+![image](https://user-images.githubusercontent.com/15696741/195193317-18e02e84-886b-4e3d-b129-b58aa22c8079.png)
+
+
+Now the mod should be installed on your game. To open the Unity Mod Manager panel where you can configure mods, press `Ctrl+F10`
+
